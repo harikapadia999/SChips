@@ -1,0 +1,53 @@
+/* Similar structure to ActivityTable.css but with specific styling for charts and bulb components */
+/* I'll keep these shorter for brevity - they follow the same design patterns */
+
+.daily-report-container,
+.bulb-status-container {
+  padding: 30px;
+  background: white;
+  min-height: 100%;
+}
+
+.chart-container {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  height: 450px;
+  position: relative;
+}
+
+.bulb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+}
+
+.bulb-card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  border: 2px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.bulb-chart {
+  position: relative;
+  height: 200px;
+  margin-bottom: 15px;
+}
+
+.chart-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.usage-percentage {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2c3e50;
+}
